@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Jihan · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Dr. Jihan Ansari by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Jihan">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @drjihanmd + Harbor DPC by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Jihan · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Dr. Jihan Ansari</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @drjihanmd IG (5.5K) ──────────────────────────────┐
+├── @drjihanmd TikTok (viral pull) ────────────────────┤
+├── My DPC Story podcast guest spot ────────────────────┤
+├── Orange County YouTube interview ────────────────────┤
+├── Harbor DPC organic + Google Ads (local search) ─────┤
+└── Cold ads (Phase 4) - Meta + YouTube ────────────────┘
+                              ↓
+                    BIO-LINK ROUTER
+                  (scorecard primary)
+                              ↓
+        ┌──── IS-DPC-RIGHT-FOR-YOUR-FAMILY SCORECARD ────┐
+        │     (ScoreApp / Typeform · 8q · 4 min)         │
+        │     Captures email + segments                  │
+        │     Local · National · Score tier              │
+        └──────────────────────┬──────────────────────────┘
+                               ↓
+              ┌────────────────┴────────────────┐
+              ↓                                 ↓
+       Local (Laguna Hills + S.OC)        National
+              ↓                                 ↓
+       HARBOR DPC ENROL                  8-TOUCH SEGMENTED NURTURE
+       (existing path · 15-min call)     (Welcome flow, 10 days)
+                                                ↓
+                                        DPC PATIENT PLAYBOOK
+                                        ($97 standard / $197 with Q&amp;A)
+                                                ↓
+                                        BUYER NURTURE
+                                        (Implementation accountability)
+                                                ↓
+                                        BRAND EVANGELIST
+                                        (Refers Harbor DPC + national audience)
+
+PARALLEL TRACK (Bottleneck #3)
+PATIENT-FACING PODCAST GUESTING CYCLE → scorecard email capture → loop
+SIGNATURE TALK → speaker fees + media slots → scorecard email capture
+BOOK PROPOSAL: &quot;The DPC Patient Playbook&quot; → trade publisher conversation
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DPC Patient Playbook landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / custom HTML</td>
+</tr>
+<tr>
+<td>VSL hero asset (or Day-1 placeholder using OC interview)</td>
+<td>1</td>
+<td>AG1 + Jihan</td>
+<td>Wistia + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + payment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit / Kajabi</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>Is-DPC-Right-For-Your-Family Scorecard quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>8-touch nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit (or Kajabi)</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>10-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Harbor DPC enrolment 15-min call flow</td>
+<td>2</td>
+<td>AG1 + Jihan</td>
+<td>Calendly + Kit</td>
+</tr>
+<tr>
+<td>Photoshoot + clinic B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Harbor DPC location + studio</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Jihan</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Patient-facing podcast guesting cycle</td>
+<td>3</td>
+<td>AG1 + Jihan</td>
+<td>PodMatch + manual outreach</td>
+</tr>
+<tr>
+<td>Signature talk + book proposal</td>
+<td>3</td>
+<td>AG1 + Jihan</td>
+<td>Speaker bureau outreach</td>
+</tr>
+<tr>
+<td>Meta + YouTube + TikTok ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads + TikTok Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Course host:</strong> Kajabi (preferred · all-in-one for the Patient Playbook product) or Teachable</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi (speed)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for healthcare audiences) or Kajabi-native</li>
+<li><strong>Quiz / Scorecard:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> Stripe (Patient Playbook) + Harbor DPC's existing membership processor stays untouched</li>
+<li><strong>Video host:</strong> Wistia (Patient Playbook content) + YouTube (long-form) + Loom (1:1 personal recap videos for high-intent local prospects)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> GHL (preferred) or Kajabi-native</li>
+<li><strong>Podcast guesting outreach:</strong> PodMatch + manual list</li>
+<li><strong>Scheduling:</strong> Calendly (default · separate calendar for Harbor DPC enrolment vs Patient Playbook Q&amp;A)</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Scorecard → Email · ScoreApp triggers Kit on quiz completion with score + location tag</li>
+<li>Email → Patient Playbook · Kit triggers Kajabi enrolment on purchase webhook</li>
+<li>Local subscriber → Harbor DPC · "Local + Score 71-100" tag triggers Calendly link delivery</li>
+<li>Calendly booking → Pre-call nurture · Kit fires 3-touch pre-call sequence on booking event</li>
+<li>Patient Playbook completion → Brand evangelist sequence · Kajabi triggers Kit on module 6 completion</li>
+<li>All events → GA4 + Meta Pixel via GTM · captures full funnel attribution</li>
+<li>CRM → Email · GHL syncs with Kit so 1:1 conversations land in the same record</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Jihan:</strong> filming (VSL + photoshoot day, podcast guesting recording cycle), monthly Q&amp;A on the Patient Playbook tier, top-line decisions on copy + brand, regulatory + clinical-content review on every patient-facing asset</li>
+<li><strong>Pedram (light touch):</strong> 2-3 frames in the photoshoot for the two-physician trust signal, 1-2 cameos on YouTube long-form</li>
+<li><strong>AG1 (Andrei):</strong> everything else - landing page build, email writing, automation setup, content production cycles, ads management, weekly reporting, podcast guesting outreach, signature talk + book proposal scaffolding</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>VSL filming delays</strong> → use existing Orange County YouTube interview as Phase 1 placeholder; replace with custom 4-min Jihan VSL by end of Phase 1</li>
+<li><strong>Regulatory / medical-content review delays</strong> → all patient-facing copy goes through Jihan + Pedram review before publish; build a 24-hour SLA into the cycle so it doesn't stall</li>
+<li><strong>Patient privacy on photoshoot</strong> → no real patient B-roll without signed release · use staged consenting models for any "patient in clinic" frames</li>
+<li><strong>Scorecard over-segmentation</strong> → start with 3 score tiers + 2 location tags; expand to 5-tier only after 1,000 quiz completions confirms volume</li>
+<li><strong>Local Harbor DPC roster cap</strong> → if local enrolment fills before Phase 4 ads launch, route ad budget to national Patient Playbook only and pause Harbor DPC ad copy</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 · Patient Playbook landing live · 30+ buyers in first 30 days</li>
+<li>Phase 2 · 1,000+ scorecard completions · 8-12% IG-to-email conversion</li>
+<li>Phase 3 · 40+ short-form posts shipped · 2 long-form podcasts published · 6 patient-facing podcast guest spots booked</li>
+<li>Phase 4 · Meta CPL under $25 (national) and under $35 (local Harbor DPC) · ROAS 3x by week 12</li>
+<li>Year-1 floor target · $150-460K incremental on top of existing Harbor DPC membership revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @drjihanmd</div>
+  </footer>
+</article>
+
+</body>
+</html>
